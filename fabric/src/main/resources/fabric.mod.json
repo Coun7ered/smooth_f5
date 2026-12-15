@@ -27,10 +27,10 @@
   ],
   "depends": {
     "fabricloader": "*",
-    "minecraft": "~26.3",
+    "minecraft": "~26.4",
     "java": ">=25",
     "fabric-api": "*",
-    "architectury": ">=22.0.0",
+    "architectury": ">=23.0.0",
     "midnightlib": ">=1.9.2"
   },
   "suggests": {

@@ -463,7 +463,7 @@ public final class SmoothCameraController {
             state.rotPrevRawYaw = targetYaw;
         }
 
-        float rotRate = Mth.clamp(SmoothF5Config.rotResponsiveness, 1.0f, 10.0f);
+        float rotRate = Math.clamp(SmoothF5Config.rotResponsiveness, 1.0f, 10.0f);
         float factor = SmoothingMath.expFactor(rotRate, dtSec);
         state.smoothYaw = Mth.lerp(factor, state.smoothYaw, state.rotTargetYaw);
         state.smoothPitch = Mth.lerp(factor, state.smoothPitch, targetPitch);

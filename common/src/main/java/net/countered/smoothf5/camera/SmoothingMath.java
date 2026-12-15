@@ -13,7 +13,7 @@ public final class SmoothingMath {
         if (dtSec <= 0.0f || rate <= 0.0f) {
             return 0.0f;
         }
-        return Mth.clamp(1.0f - (float) Math.exp(-rate * dtSec), 0.0f, 1.0f);
+        return Math.clamp(1.0f - (float) Math.exp(-rate * dtSec), 0.0f, 1.0f);
     }
 
     public static Vec3 expLerpVec3(Vec3 current, Vec3 target, float rateH, float rateV, float dtSec) {
@@ -27,7 +27,7 @@ public final class SmoothingMath {
     }
 
     public static float ease(float t, TransitionStyle style) {
-        float clamped = Mth.clamp(t, 0.0f, 1.0f);
+        float clamped = Math.clamp(t, 0.0f, 1.0f);
         return switch (style) {
             case ORBIT, EASE_OUT -> {
                 float inv = 1.0f - clamped;

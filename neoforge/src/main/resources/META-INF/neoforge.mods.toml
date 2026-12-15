@@ -16,21 +16,21 @@ iconFile = "icon.png"
 [[dependencies.smooth_f5]]
 modId = "neoforge"
 type = "required"
-versionRange = "[26.3,)"
+versionRange = "[26.4,)"
 ordering = "NONE"
 side = "BOTH"
 
 [[dependencies.smooth_f5]]
 modId = "minecraft"
 type = "required"
-versionRange = "[26.3,)"
+versionRange = "[26.4,)"
 ordering = "NONE"
 side = "BOTH"
 
 [[dependencies.smooth_f5]]
 modId = "architectury"
 type = "required"
-versionRange = "[22.0.0,)"
+versionRange = "[23.0.0,)"
 ordering = "AFTER"
 side = "BOTH"
 
