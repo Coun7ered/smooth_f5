@@ -37,7 +37,7 @@ side = "BOTH"
 [[dependencies.smooth_f5]]
 modId = "midnightlib"
 type = "required"
-versionRange = "[1.9.2,)"
+versionRange = "[1.10.1,)"
 ordering = "AFTER"
 side = "BOTH"
 

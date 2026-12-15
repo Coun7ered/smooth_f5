@@ -31,7 +31,7 @@
     "java": ">=25",
     "fabric-api": "*",
     "architectury": ">=23.0.0",
-    "midnightlib": ">=1.9.2"
+    "midnightlib": ">=1.10.1"
   },
   "suggests": {
     "another-mod": "*"
